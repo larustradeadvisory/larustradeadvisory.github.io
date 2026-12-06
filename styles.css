@@ -98,8 +98,6 @@ h3 { font-size: 1.35rem; font-weight: 600; }
   padding: 6px 14px; font-size: .9rem; font-weight: 600;
 }
 .lead { font-size: 1.15rem; max-width: 56ch; color: #e6eef5; }
-.countdown { margin: 24px 0 0; color: var(--mint); font-size: 1rem; }
-.countdown strong { font-family: var(--serif); font-size: 1.6rem; color: #fff; }
 
 /* Buttons */
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -119,7 +117,6 @@ h3 { font-size: 1.35rem; font-weight: 600; }
 /* Sections */
 .section { padding: 64px 0; }
 .alt { background: var(--alt); }
-.deadline { font-size: 1.1rem; max-width: 70ch; border-left: 4px solid var(--teal); padding-left: 14px; }
 
 .cards { display: grid; gap: 16px; margin-top: 28px; grid-template-columns: 1fr; }
 .card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: 8px; padding: 22px; }

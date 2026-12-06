@@ -1,21 +1,3 @@
-// Countdown to the EPR deadline: 31 Dec 2026 23:59 IST. Hidden after that.
-(function () {
-  var deadline = new Date("2026-12-31T23:59:00+05:30").getTime();
-  var box = document.getElementById("countdown");
-  var out = document.getElementById("days");
-  if (!box || !out) return;
-
-  function tick() {
-    var ms = deadline - Date.now();
-    if (ms <= 0) { box.hidden = true; return; }
-    var days = Math.ceil(ms / 86400000);
-    out.textContent = days + (days === 1 ? " day" : " days");
-    box.hidden = false;
-  }
-  tick();
-  setInterval(tick, 3600000);
-})();
-
 // Contact form: no backend, so build a prefilled email the visitor sends themselves.
 (function () {
   var TO = "larustradeadvisory@gmail.com";
@@ -52,7 +34,8 @@
   });
 
   // Quote buttons jump to the form with the topic preselected (mailto still works without JS).
-  document.querySelectorAll('a[href^="mailto:"][href*="subject="]').forEach(function (a) {
+  // Links marked data-direct keep their plain mailto behaviour.
+  document.querySelectorAll('a[href^="mailto:"][href*="subject="]:not([data-direct])').forEach(function (a) {
     a.addEventListener("click", function (e) {
       e.preventDefault();
       topic.value = decodeURIComponent(a.getAttribute("href").split("subject=")[1]);
